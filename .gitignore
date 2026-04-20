@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.npm
+dist/
+dist-ssr/
+*.local
+
+# Environment
+.env
+.env.test
+.env.production
+
+# Database
+*.sqlite
+*.sqlite-journal
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System Files
+.DS_Store
+Thumbs.db
